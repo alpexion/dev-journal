@@ -10,3 +10,5 @@ Update content (2019-08-29 18:55)
 
 Refactor (2019-09-03 20:51)
 
+Minor cleanup (2019-09-05 20:28)
+
