@@ -32,3 +32,5 @@ Fix typo (2019-10-15 10:02)
 
 Update README (2019-10-16 21:43)
 
+Minor cleanup (2019-10-21 18:55)
+
