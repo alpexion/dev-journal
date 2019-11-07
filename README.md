@@ -42,3 +42,5 @@ Update README (2019-11-01 13:52)
 
 Update README (2019-11-07 10:05)
 
+Improve docs (2019-11-07 16:30)
+
