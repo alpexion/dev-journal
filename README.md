@@ -46,3 +46,5 @@ Improve docs (2019-11-07 16:30)
 
 Housekeeping (2019-11-12 16:38)
 
+Minor cleanup (2019-11-15 10:46)
+
