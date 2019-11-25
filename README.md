@@ -56,3 +56,5 @@ Adjust formatting (2019-11-21 19:11)
 
 Improve docs (2019-11-25 11:58)
 
+Tweak config (2019-11-25 12:30)
+
