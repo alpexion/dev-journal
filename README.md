@@ -54,3 +54,5 @@ Refactor (2019-11-20 11:41)
 
 Adjust formatting (2019-11-21 19:11)
 
+Improve docs (2019-11-25 11:58)
+
