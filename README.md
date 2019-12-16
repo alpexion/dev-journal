@@ -72,3 +72,5 @@ Update README (2019-12-11 21:20)
 
 Polish (2019-12-13 20:24)
 
+Adjust formatting (2019-12-16 16:30)
+
