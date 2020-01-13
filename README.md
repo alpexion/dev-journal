@@ -98,3 +98,5 @@ Update README (2020-01-08 17:11)
 
 Polish (2020-01-13 10:18)
 
+Minor cleanup (2020-01-13 14:13)
+
