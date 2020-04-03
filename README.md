@@ -174,3 +174,5 @@ Update README (2020-04-01 16:34)
 
 Minor cleanup (2020-04-02 15:08)
 
+Improve docs (2020-04-02 20:03)
+
