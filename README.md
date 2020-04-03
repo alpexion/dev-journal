@@ -176,3 +176,5 @@ Minor cleanup (2020-04-02 15:08)
 
 Improve docs (2020-04-02 20:03)
 
+Refactor (2020-04-02 21:00)
+
