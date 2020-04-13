@@ -186,3 +186,5 @@ Update README (2020-04-08 22:30)
 
 Update README (2020-04-10 16:32)
 
+Improve docs (2020-04-13 18:59)
+
