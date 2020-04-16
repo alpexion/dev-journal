@@ -190,3 +190,5 @@ Improve docs (2020-04-13 18:59)
 
 Minor cleanup (2020-04-15 10:16)
 
+Tweak config (2020-04-16 19:05)
+
