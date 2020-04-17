@@ -192,3 +192,5 @@ Minor cleanup (2020-04-15 10:16)
 
 Tweak config (2020-04-16 19:05)
 
+Refactor (2020-04-16 21:05)
+
