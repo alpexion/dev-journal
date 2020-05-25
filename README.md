@@ -236,3 +236,5 @@ Update README (2020-05-22 11:05)
 
 Adjust formatting (2020-05-22 22:27)
 
+Polish (2020-05-25 12:16)
+
