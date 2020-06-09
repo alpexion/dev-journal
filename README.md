@@ -254,3 +254,5 @@ Update README (2020-06-02 11:42)
 
 Housekeeping (2020-06-03 20:11)
 
+Improve docs (2020-06-09 09:50)
+
