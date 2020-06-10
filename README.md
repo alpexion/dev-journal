@@ -262,3 +262,5 @@ Improve docs (2020-06-09 21:51)
 
 Minor cleanup (2020-06-10 14:10)
 
+Add notes (2020-06-10 18:46)
+
