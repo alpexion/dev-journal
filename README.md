@@ -354,3 +354,5 @@ Minor cleanup (2020-08-10 22:28)
 
 Tweak config (2020-08-11 11:41)
 
+Update README (2020-08-11 20:10)
+
