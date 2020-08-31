@@ -378,3 +378,5 @@ Update README (2020-08-27 21:20)
 
 Improve docs (2020-08-28 18:45)
 
+Small fix (2020-08-31 09:37)
+
