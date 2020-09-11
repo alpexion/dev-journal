@@ -400,3 +400,5 @@ Add notes (2020-09-11 12:07)
 
 Improve docs (2020-09-11 14:00)
 
+Minor cleanup (2020-09-11 15:15)
+
