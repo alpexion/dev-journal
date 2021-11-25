@@ -1340,3 +1340,5 @@ Adjust formatting (2021-11-25 15:06)
 
 Update README (2021-11-25 17:02)
 
+Improve docs (2021-11-25 18:48)
+
