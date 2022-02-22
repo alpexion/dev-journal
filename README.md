@@ -1636,3 +1636,5 @@ Update README (2022-02-22 11:56)
 
 Adjust formatting (2022-02-22 13:39)
 
+Refactor (2022-02-22 14:55)
+
