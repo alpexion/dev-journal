@@ -1712,3 +1712,5 @@ Adjust formatting (2022-03-15 21:42)
 
 Update README (2022-03-17 09:21)
 
+Refactor (2022-03-17 09:41)
+
