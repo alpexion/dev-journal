@@ -2004,3 +2004,5 @@ Update README (2022-06-09 12:17)
 
 Tweak config (2022-06-09 14:40)
 
+Improve docs (2022-06-09 17:14)
+
