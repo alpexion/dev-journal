@@ -2560,3 +2560,5 @@ Update README (2022-11-17 15:45)
 
 Minor cleanup (2022-11-18 11:49)
 
+Improve docs (2022-11-18 17:12)
+
