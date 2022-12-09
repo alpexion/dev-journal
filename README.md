@@ -2628,3 +2628,5 @@ Update README (2022-12-09 13:12)
 
 Refactor (2022-12-09 13:55)
 
+Improve docs (2022-12-09 18:37)
+
