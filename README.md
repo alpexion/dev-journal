@@ -6200,3 +6200,5 @@ Refactor (2025-06-26 17:33)
 
 Update README (2025-06-27 11:05)
 
+Improve docs (2025-06-27 19:01)
+
