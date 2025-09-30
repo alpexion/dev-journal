@@ -6606,3 +6606,5 @@ Fix typo (2025-09-29 15:41)
 
 Adjust formatting (2025-09-29 18:54)
 
+Improve docs (2025-09-30 13:52)
+
