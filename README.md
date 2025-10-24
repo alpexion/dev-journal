@@ -6710,3 +6710,5 @@ Update README (2025-10-23 19:23)
 
 Adjust formatting (2025-10-23 20:41)
 
+Improve docs (2025-10-24 10:19)
+
