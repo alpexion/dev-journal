@@ -6970,3 +6970,5 @@ Tweak config (2025-12-17 17:51)
 
 Minor cleanup (2025-12-17 19:00)
 
+Improve docs (2025-12-17 19:55)
+
