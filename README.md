@@ -6982,3 +6982,5 @@ Update README (2025-12-22 09:07)
 
 Tweak config (2025-12-22 11:10)
 
+Add notes (2025-12-22 15:15)
+
