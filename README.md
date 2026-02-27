@@ -7222,3 +7222,5 @@ Fix typo (2026-02-26 16:34)
 
 Adjust formatting (2026-02-26 18:25)
 
+Improve docs (2026-02-26 19:12)
+
